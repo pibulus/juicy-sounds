@@ -2,6 +2,10 @@
 
 Dead simple mechanical keyboard sounds for web apps. Make typing feel amazing.
 
+![Juicy Sounds mechanical keyboard demo with Cherry MX Black, Blue, and Topre Purple packs](screenshots/hero.png)
+
+**[Try the live demo →](https://pibulus.github.io/juicy-sounds/)**
+
 ## ✨ Features
 
 - 🎹 **Real Mechanical Keyboard Sounds** - Cherry MX Black recordings with 88+ keys mapped
