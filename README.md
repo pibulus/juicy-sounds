@@ -249,6 +249,8 @@ Need the **spirit**? For everything that *isn't* a physical texture — clicks, 
 
 They stack beautifully in one app (juicy for keystrokes, weightless for UI feedback) and share one mute/volume preference via the `softstack:sound` localStorage key — the user silences one, both go quiet.
 
+Want the full **synesthetic typing nervous system** — pairing these mechanical keyboard packs with speed-reactive Canvas 2D sparkles and Session Fate musicality? Check out sibling repo [🌈 synesthetic-typing](https://github.com/pibulus/synesthetic-typing) (`v3`, live in [DaySay](https://daysay.app)).
+
 ## License
 
 MIT - Use it however you want!
